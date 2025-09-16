@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "541903350514",
+    "firebase_url": "https://flutter-1-57137-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "flutter-1-57137",
+    "storage_bucket": "flutter-1-57137.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541903350514:android:df83632a2236d04d33fe6b",
+        "android_client_info": {
+          "package_name": "com.example.authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3EfY7N7tnf8W_vcXAmMVBvihXCWni4wM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541903350514:android:604431bdfb61e8aa33fe6b",
+        "android_client_info": {
+          "package_name": "com.example.authetication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3EfY7N7tnf8W_vcXAmMVBvihXCWni4wM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541903350514:android:01b708fd965cfc9533fe6b",
+        "android_client_info": {
+          "package_name": "com.example.to_do_app_api"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3EfY7N7tnf8W_vcXAmMVBvihXCWni4wM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
